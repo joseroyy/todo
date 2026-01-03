@@ -1,0 +1,29 @@
+{
+    "project_info": {
+        "project_number": "438735307000",
+        "project_id": "todo-eb913",
+        "storage_bucket": "todo-eb913.firebasestorage.app"
+    },
+    "client": [
+        {
+            "client_info": {
+                "mobilesdk_app_id": "1:438735307000:android:d2d8b0340ab532d545bb0d",
+                "android_client_info": {
+                    "package_name": "com.taskmaster"
+                }
+            },
+            "oauth_client": [],
+            "api_key": [
+                {
+                    "current_key": "AIzaSyDz9RCPoUOCIwBi6U0ccVDjATiPEpasH5k"
+                }
+            ],
+            "services": {
+                "appinvite_service": {
+                    "other_platform_oauth_client": []
+                }
+            }
+        }
+    ],
+    "configuration_version": "1"
+}
